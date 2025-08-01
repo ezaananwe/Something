@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Special Surprise For You! 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', cursive, sans-serif;
+      background: linear-gradient(135deg, #ffb6c1 0%, #ffe4e1 100%);
+      overflow-x: hidden;
+      color: #d72660;
+    }
+    header {
+      background: linear-gradient(90deg, #ff69b4, #ffe4e1);
+      padding: 30px 0 20px 0;
+      text-align: center;
+      box-shadow: 0 2px 14px #e7548055;
+    }
+    header h1 {
+      font-size: 2.7em;
+      color: #e75480;
+      margin: 0;
+      letter-spacing: 2px;
+      animation: fadeInDown 2s;
+    }
+    @keyframes fadeInDown {
+      0% {opacity: 0; transform: translateY(-40px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+    nav {
+      margin: 18px 0 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav button {
+      background: #d72660;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      padding: 10px 28px;
+      font-size: 1em;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 2px 8px #d7266020;
+      transition: background 0.3s;
+    }
+    nav button:hover {
+      background: #e75480;
+      transform: scale(1.07);
+    }
+    section {
+      padding: 34px 8vw;
+      min-height: 350px;
+      display: none;
+      animation: fadeInUp 1s;
+    }
+    .active-section {
+      display: block;
+    }
+    @keyframes fadeInUp {
+      0% {opacity: 0; transform: translateY(30px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+    .love-wall {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+    }
+    .love-card {
+      background: #fff0f6;
+      border-radius: 18px;
+      box-shadow: 0 2px 10px #e7548040;
+      padding: 22px 19px;
+      min-width: 220px;
+      max-width: 320px;
+      margin: 8px;
+      text-align: center;
+      font-size: 1.1em;
+      color: #d72660;
+      transition: transform 0.2s;
+    }
+    .love-card:hover {
+      transform: scale(1.04) rotate(-2deg);
+      box-shadow: 0 6px 24px #e7548040;
+    }
+    .game-container {
+      text-align: center;
+    }
+    .heart-count {
+      font-size: 2.2em;
+      margin-bottom: 12px;
+    }
+    .game-btn {
+      background: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 17px 45px;
+      font-size: 1.2em;
+      margin-top: 18px;
+      cursor: pointer;
+      box-shadow: 0 2px 8px #d7266020;
+      font-weight: 600;
+      animation: pulseBtn 1.7s infinite;
+    }
+    @keyframes pulseBtn {
+      0% {box-shadow: 0 0 10px #ffb6c180;}
+      70% {box-shadow: 0 0 26px #e7548040;}
+      100% {box-shadow: 0 0 10px #ffb6c180;}
+    }
+    /* .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+    }
+    .gallery img, .gallery video {
+      max-width: 240px;
+      border-radius: 13px;
+      box-shadow: 0 2px 10px #d7266040;
+      margin-bottom: 10px;
+    } */
+    .secret-section {
+      text-align: center;
+      margin-top: 32px;
+    }
+    .secret-btn {
+      background: #d72660;
+      color: white;
+      border: none;
+      border-radius: 22px;
+      padding: 16px 40px;
+      font-size: 1.1em;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 2px 8px #d7266020;
+      margin-bottom: 20px;
+    }
+    .secret-msg {
+      display: none;
+      background: #fff0f6;
+      border-radius: 18px;
+      box-shadow: 0 2px 10px #e7548040;
+      padding: 25px 18px;
+      font-size: 1.2em;
+      color: #e75480;
+      margin-top: 18px;
+    }
+    footer {
+      background: #ffe4e1;
+      text-align: center;
+      padding: 26px;
+      font-size: 1.1em;
+      color: #d72660;
+      border-top: 2px solid #ffb6c1;
+      margin-top: 44px;
+      font-family: 'Segoe UI', cursive, sans-serif;
+    }
+    /* @media (max-width: 600px) {
+      nav {flex-direction: column;}
+      section {padding: 24px 3vw;}
+      .gallery img, .gallery video {max-width: 95vw;}
+      .love-card {min-width: 80vw;}
+    } */
+  </style>
+</head>
+<body>
+  <header>
+    <h1>A Little Surprise For You! 💖</h1>
+    <nav>
+      <button onclick="showSection('loveWall')">Love Wall</button>
+      <button onclick="showSection('games')">Mini Game</button>
+      <!-- <button onclick="showSection('gallery')">Our Gallery</button> -->
+      <button onclick="showSection('secret')">Secret Message</button>
+    </nav>
+  </header>
+
+  <!-- Love Wall Section -->
+  <section id="loveWall" class="active-section">
+    <h2>Ik life is hard for you but..</h2>
+    <div class="love-wall">
+      <div class="love-card">Maheen, you’re the reason ordinary moments feel magical! 🌞</div>
+      <div class="love-card">Every second with you feels like a beautiful forever. 💫</div>
+      <div class="love-card">Your smile makes everything better! </div>
+      <div class="love-card">You’re my favorite notification. 📲❤️</div>
+      <div class="love-card">"In a world full of stars, you're my favorite sparkle, Maheen! 👑</div>
+      <div class="love-card">You're the dream I never want to wake up from!</div>
+      <div class="love-card">You're not just a part of my day you are my day! 🤗</div>
+      <div class="love-card">Maheen, you're the calm in my chaos! 🍕💗</div>
+      <div class="love-card">With you, every heartbeat feels like poetry! 💕</div>
+    </div>
+  </section>
+
+  <!-- Mini Game Section -->
+  <section id="games">
+    <h2>Mini Game: Count the Hearts! 💗</h2>
+    <div class="game-container">
+      <div class="heart-count" id="heartCount">0</div>
+      <button class="game-btn" onclick="addHeart()">Tap Heart 💖</button>
+      <div id="gameMsg" style="font-size:1.1em;margin-top:18px;color:#e75480;"></div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <!-- <section id="gallery">
+    <h2>Our Gallery 📸</h2>
+    <div class="gallery">
+      <img src="https://media.giphy.com/media/3o6Zt481isNVuQI1l6/giphy.gif" alt="Hug GIF">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=500&q=60" alt="Cute Memory">
+      <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Funny GIF">
+      <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?fit=crop&w=500&q=60" alt="Sweet Moment">
+      <img src="https://media.giphy.com/media/5GoVLqeAOo6PK/giphy.gif" alt="Love GIF">
+    </div>
+  </section> -->
+
+  <!-- Secret Section -->
+  <section id="secret">
+    <h2>Secret Message 🔐</h2>
+    <div class="secret-section">
+      <button class="secret-btn" onclick="revealSecret()">Unlock Surprise!</button>
+      <div class="secret-msg" id="secretMsg">
+        <b>Hey, My Beautiful Woman 😍</b><br>
+        I just want to remind you how truly special you are.<br>
+        Maheen,
+
+Sometimes, I stare at the night sky here in Pakistan and wonder…
+are you looking at the same stars from Japan?
+
+The distance between us is thousands of miles… but in my heart, you are closer than my next breath.
+Every day without you feels like a story paused in the middle waiting for its happiest chapter to begin again.
+
+I miss the way your laughter sounds in my mind.
+I miss your "good mornings" that felt warmer than the sun.
+I miss you in ways that words cannot carry.
+
+You may be far from my hands…
+but never, not even for a second, far from my prayers.
+
+I hide your name in my every dua.
+I whisper your smile into my dreams.
+And when no one is watching, I speak to you like you’re still here because in my heart, you never left.
+
+Come back soon, Maheen.
+Not just to my world…
+but to the part of me that only feels alive when you're near.
+
+Forever yours,
+Ezaan
+
+<br>
+        <br>
+        You’re my dream come true I love you! 💗<br>
+        <!-- <img src="https://media.giphy.com/media/2A75RyXVzzSI2bx4Gj/giphy.gif" alt="Cute GIF" style="width:80%;border-radius:12px;"> -->
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Made with 💖 by <b>Ezaan</b>  Just for you!<br>
+    <span style="font-size:0.95em;color:#e75480;">Keep smiling and stay happy!</span>
+  </footer>
+
+  <script>
+    // Section switching
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(s => s.classList.remove('active-section'));
+      document.getElementById(id).classList.add('active-section');
+    }
+
+    // Mini Game: Count the Hearts
+    let hearts = 0;
+    function addHeart() {
+      hearts++;
+      document.getElementById('heartCount').innerText = hearts;
+      if (hearts === 5) {
+        document.getElementById('gameMsg').innerText = "Yay! 5 hearts! You’re loved!";
+      } else if (hearts === 10) {
+        document.getElementById('gameMsg').innerText = "Wow! 10 hearts! Love overload!";
+      } else if (hearts === 20) {
+        document.getElementById('gameMsg').innerText = "20 hearts! My love for you is endless!";
+      }
+    }
+
+    // Secret Message
+    function revealSecret() {
+      document.getElementById('secretMsg').style.display = 'block';
+    }
+
+    // Animated hearts background (optional, can be removed for speed)
+    for (let i = 0; i < 16; i++) {
+      let heart = document.createElement('img');
+      heart.src = 'https://pngimg.com/uploads/heart/heart_PNG51337.png';
+      heart.style.position = 'fixed';
+      heart.style.left = Math.random()*100 + 'vw';
+      heart.style.top = Math.random()*100 + 'vh';
+      heart.style.width = '34px';
+      heart.style.opacity = 0.3 + Math.random()*0.6;
+      heart.style.zIndex = 0;
+      heart.style.pointerEvents = 'none';
+      heart.style.animation = `floatUp${i} 6s linear infinite`;
+      document.body.appendChild(heart);
+      let keyframes = `
+        @keyframes floatUp${i} {
+          0% {transform: translateY(0);}
+          100% {transform: translateY(-120vh);}
+        }
+      `;
+      let styleSheet = document.createElement("style");
+      styleSheet.type = "text/css";
+      styleSheet.innerText = keyframes;
+      document.head.appendChild(styleSheet);
+    }
+  </script>
+</body>
+</html>
